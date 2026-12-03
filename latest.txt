@@ -1,8 +1,8 @@
 KEAU1
-version=4.2.1
-notes=4.2.1: the sanity meter is removed (the wardrobes stay), clearer Steam message for co-op
-base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.2.1/
-file=84eb5cd37f5cfed5a8be4aa74025cf59d40a5df57700617232f472517ae5d29a|32094208|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
+version=4.3.0
+notes=4.3: Roguelite (new machine in the Arcade), a much better Pinball, and Tattletail no longer trails behind you when you run.
+base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.3.0/
+file=c5f7561e71495febdfaf3fb2c144a86fa40a85a6a13e1ff1eecece3f3b11e454|32231936|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
 file=02d906d6005a2057227283cefa5ad8a7cd331e561661c9abd5373e1be0697586|739858|Sounds/children_boo.wav|Sounds__children_boo.wav
 file=198e1c1c125379392894fb30be9589c76b5d4d3b9e9a90a5bc636b24e5e5fa9d|928786|Sounds/children_yay.wav|Sounds__children_yay.wav
 file=a1fe8afda1da9c3e8b7bf59703a923a3f30c76677d6b4119a0fcbc6ff00d537f|8157074|Sounds/rc_bg.wav|Sounds__rc_bg.wav
