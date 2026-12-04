@@ -1,8 +1,8 @@
 KEAU1
-version=4.4.1
-notes=Snacks and maids: nachos, hot dogs, pretzels, cotton candy and candy in the theater, throw them and a little maid Tattletail (and her ninja backup) sweeps it up
-base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.4.1/
-file=59e379286dbee2b10ea46c2d83681e2e83d59b9125cb114aa365a5a6274f5562|34257920|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
+version=4.4.2
+notes=Online theater: the party leader's screen for everyone, shared maids and snacks
+base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.4.2/
+file=f70a12f9eb75277adcac499176f584311afc6e0c92d58984eaef1ac145df46ee|34265088|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
 file=f3f51c6b039b91522bad016e66aae23caad8229563bd1697b70a036dd3043965|2502049|Sounds/casino_theme.ogg|Sounds__casino_theme.ogg
 file=02d906d6005a2057227283cefa5ad8a7cd331e561661c9abd5373e1be0697586|739858|Sounds/children_boo.wav|Sounds__children_boo.wav
 file=198e1c1c125379392894fb30be9589c76b5d4d3b9e9a90a5bc636b24e5e5fa9d|928786|Sounds/children_yay.wav|Sounds__children_yay.wav
