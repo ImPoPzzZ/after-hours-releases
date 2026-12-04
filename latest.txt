@@ -1,14 +1,13 @@
 KEAU1
-version=4.3.0
-notes=4.3: Roguelite (new machine in the Arcade), a much better Pinball, and Tattletail no longer trails behind you when you run.
-base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.3.0/
-file=c5f7561e71495febdfaf3fb2c144a86fa40a85a6a13e1ff1eecece3f3b11e454|32231936|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
+version=4.4.0
+notes=The Casino Update: a bigger Arcade, a casino, a theater, a claw machine, 8-ball pool, TATTLECHESS, TATTLEPOLY and TATTLE CARDS
+base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.4.0/
+file=260bba21e6693ef0de0c636370df5ff4178ec6e9dcc8bdcca50d4335242499b4|34217472|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
+file=f3f51c6b039b91522bad016e66aae23caad8229563bd1697b70a036dd3043965|2502049|Sounds/casino_theme.ogg|Sounds__casino_theme.ogg
 file=02d906d6005a2057227283cefa5ad8a7cd331e561661c9abd5373e1be0697586|739858|Sounds/children_boo.wav|Sounds__children_boo.wav
 file=198e1c1c125379392894fb30be9589c76b5d4d3b9e9a90a5bc636b24e5e5fa9d|928786|Sounds/children_yay.wav|Sounds__children_yay.wav
-file=a1fe8afda1da9c3e8b7bf59703a923a3f30c76677d6b4119a0fcbc6ff00d537f|8157074|Sounds/rc_bg.wav|Sounds__rc_bg.wav
-file=469ddecf613cde2b72b1aca1e34883e89a182783c851fbe2595bf77df4b65044|7808402|Sounds/rc_combat_0.wav|Sounds__rc_combat_0.wav
-file=8999a5c192561b6232fd7483f48cc6b736ab047bbc79d809523645a8487acd07|8541074|Sounds/rc_combat_1.wav|Sounds__rc_combat_1.wav
-file=e805174dba3261c5f17d74062004a9a65b706b6b28b09c4373cb9e095062510a|7602578|Sounds/rc_combat_2.wav|Sounds__rc_combat_2.wav
-file=e29bd199dfa45787d5f48e94994b7d80f15ce78266686cbd85730d434daa8948|7541138|Sounds/rc_combat_3.wav|Sounds__rc_combat_3.wav
-file=50a2071a67c9c5a47495d57bcbdd2585530a64867bee954717b74c6b9a0071b3|7574930|Sounds/rc_combat_4.wav|Sounds__rc_combat_4.wav
-file=f031b6ee7fd291c34123d47c82d8f1327966f8dfb6eae81ab59e02c67fdb87e4|8029586|Sounds/rc_facility_bg.wav|Sounds__rc_facility_bg.wav
+file=b738f5e85bf93c2950a3c590021244451143b0ca6121c56be93d6cdba89149cd|39424|TheaterBrowser/AfterHoursTheater.exe|TheaterBrowser__AfterHoursTheater.exe
+file=051099983b896673909e01a1f631b6652abb88da95c9f06f3efef4be033091fa|174|TheaterBrowser/AfterHoursTheater.exe.config|TheaterBrowser__AfterHoursTheater.exe.config
+file=43319abb99f77a74cc7e05c987e8e3dc9029bfd95bb2bbb9eef61c4976998313|703328|TheaterBrowser/Microsoft.Web.WebView2.Core.dll|TheaterBrowser__Microsoft.Web.WebView2.Core.dll
+file=ad7fa76950f997368c17e8cc83cbaa2e75f8f9b4e66ad793ced7db82cb66caec|38752|TheaterBrowser/Microsoft.Web.WebView2.WinForms.dll|TheaterBrowser__Microsoft.Web.WebView2.WinForms.dll
+file=37996d81f0f3a13e93549f74f722fce25d70b00e93e4a470c34b75d7231bfd1d|195424|TheaterBrowser/WebView2Loader.dll|TheaterBrowser__WebView2Loader.dll
