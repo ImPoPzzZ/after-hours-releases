@@ -1,8 +1,8 @@
 KEAU1
-version=4.4.5
-notes=The GAME OVER screen now comes up when Mama catches you in a game started from an Arcade cabinet
-base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.4.5/
-file=e3cdbe0ee31e5d5149a010bbebdcd6674f7f1f17b11f677c074aa7c9a1a2b37a|33960448|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
+version=4.4.6
+notes=The little bouncy balls and beach balls in the Arcade now settle on the floor instead of bouncing forever
+base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.4.6/
+file=c253260205ee38f1640b9bf3da43a92f369e519e36bdb5722d58c7fe2d97f9a8|33960448|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
 file=f3f51c6b039b91522bad016e66aae23caad8229563bd1697b70a036dd3043965|2502049|Sounds/casino_theme.ogg|Sounds__casino_theme.ogg
 file=02d906d6005a2057227283cefa5ad8a7cd331e561661c9abd5373e1be0697586|739858|Sounds/children_boo.wav|Sounds__children_boo.wav
 file=198e1c1c125379392894fb30be9589c76b5d4d3b9e9a90a5bc636b24e5e5fa9d|928786|Sounds/children_yay.wav|Sounds__children_yay.wav
