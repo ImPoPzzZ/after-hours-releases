@@ -1,8 +1,8 @@
 KEAU1
-version=4.4.2
-notes=Online theater: the party leader's screen for everyone, shared maids and snacks
-base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.4.2/
-file=f70a12f9eb75277adcac499176f584311afc6e0c92d58984eaef1ac145df46ee|34265088|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
+version=4.4.3
+notes=New slot machine: TATTLE MAGIC
+base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.4.3/
+file=50dbcaab7c2af910ae68ed0cdb3d86bb5e0aa089d5f46df2059f0c8c33de1c5d|33875456|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
 file=f3f51c6b039b91522bad016e66aae23caad8229563bd1697b70a036dd3043965|2502049|Sounds/casino_theme.ogg|Sounds__casino_theme.ogg
 file=02d906d6005a2057227283cefa5ad8a7cd331e561661c9abd5373e1be0697586|739858|Sounds/children_boo.wav|Sounds__children_boo.wav
 file=198e1c1c125379392894fb30be9589c76b5d4d3b9e9a90a5bc636b24e5e5fa9d|928786|Sounds/children_yay.wav|Sounds__children_yay.wav
