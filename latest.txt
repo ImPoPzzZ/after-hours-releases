@@ -1,8 +1,8 @@
 KEAU1
-version=4.5.0
-notes=4.5 early access: Tattletail: Ghosts, blackjack and roulette played at the table with Mr White, an Air Hockey challenger, a Pool Tattletail, lobby gadgets and toys. Online needs 4.5
-base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.5.0/
-file=a4ca3f6b615942a6de8d919596ae901bfbbb6fcc8744c4ff8f6d28d615b6dff2|37692928|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
+version=4.5.1
+notes=4.5: Tattletail: Ghosts, blackjack and roulette played at the table with Mr White, an Air Hockey challenger, a Pool Tattletail, lobby gadgets and toys. Online needs 4.5
+base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.5.1/
+file=2a268c8dbc567a5c2ea91e42484dc24bb15033dc6452ab3e83bf45dbe65447d8|37692928|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
 file=f3f51c6b039b91522bad016e66aae23caad8229563bd1697b70a036dd3043965|2502049|Sounds/casino_theme.ogg|Sounds__casino_theme.ogg
 file=02d906d6005a2057227283cefa5ad8a7cd331e561661c9abd5373e1be0697586|739858|Sounds/children_boo.wav|Sounds__children_boo.wav
 file=198e1c1c125379392894fb30be9589c76b5d4d3b9e9a90a5bc636b24e5e5fa9d|928786|Sounds/children_yay.wav|Sounds__children_yay.wav
