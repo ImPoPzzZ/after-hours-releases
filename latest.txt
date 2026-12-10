@@ -1,8 +1,9 @@
 KEAU1
-version=4.5.2
-notes=4.5.2: Mr White, the casino dealer, has no hands or sleeves any more (Tattletails don't have arms).
-base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.5.2/
-file=7a63d5a5687b32d32d6d5acdca3b5f876c9028aff7e043c3fa19b4224eba5b80|37413888|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
+version=4.6.0
+notes=4.6: Beware The One Who Whispers. The lift in the lobby goes down to the Underside, Gold is a new character, Ms. Scarlet and the Gambler join the casino, and you can throw the Tattletails. Online needs 4.6
+base=https://github.com/ImPoPzzZ/after-hours-releases/releases/download/v4.6.0/
+file=5de7520c6860627114c72a0c90839c78f9ae02275bb590587f548f36376b9ba5|47682048|KaleidoscopeEndless.dll|KaleidoscopeEndless.dll
+file=8895806878b20471ca99fc1db313eae0ba8424fa0678d4d019785a1ca1cdd736|1841399|Sounds/arcade_theme.ogg|Sounds__arcade_theme.ogg
 file=f3f51c6b039b91522bad016e66aae23caad8229563bd1697b70a036dd3043965|2502049|Sounds/casino_theme.ogg|Sounds__casino_theme.ogg
 file=02d906d6005a2057227283cefa5ad8a7cd331e561661c9abd5373e1be0697586|739858|Sounds/children_boo.wav|Sounds__children_boo.wav
 file=198e1c1c125379392894fb30be9589c76b5d4d3b9e9a90a5bc636b24e5e5fa9d|928786|Sounds/children_yay.wav|Sounds__children_yay.wav
